@@ -1474,3 +1474,12 @@
 - [ ] https://job-boards.greenhouse.io/rollstack/jobs/4773051008 | Rollstack | Analytics Engineer (NA/Europe Remote)
 - [ ] https://apply.workable.com/midnite/j/82AF72AB08/ | Midnite | Senior Data Engineer (UK Remote)
 - [ ] https://jobs.lever.co/jobgether/7332aed1-42ae-4ecf-82c4-787da3124bf9 | Jobgether | Senior Data Engineer - Team Lead (Remote)
+- [ ] https://job-boards.greenhouse.io/coinme/jobs/4692858008 | Coinme | Senior Data Engineer
+- [ ] https://job-boards.greenhouse.io/overstory/jobs/4549357101 | Overstory | Senior Data Engineer
+- [ ] https://job-boards.greenhouse.io/zencoder/jobs/4742088007 | Zencoder | Senior Data Engineer
+- [ ] https://job-boards.greenhouse.io/intelluminc/jobs/4789930008 | Intellum | Senior Data Engineer
+- [ ] https://job-boards.greenhouse.io/protonai/jobs/5597129004 | Proton.ai | Senior Data Engineer - Client Integrations
+- [ ] https://jobs.lever.co/massive-rocket/e5dd6cc9-b014-4e5b-9bcf-24593afc2867 | Massive Rocket | Senior Data Engineer (Databricks)
+- [ ] https://job-boards.greenhouse.io/mercury/jobs/6217794004 | Mercury | Senior Analytics Engineer
+- [ ] https://job-boards.greenhouse.io/workleap/jobs/4555456007 | Workleap | Director of Data Engineering
+- [ ] https://job-boards.greenhouse.io/distantjob/jobs/8940352002 | DistantJob | Senior Data Platform Engineer (Analytics & AI)
