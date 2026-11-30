@@ -1483,3 +1483,24 @@
 - [ ] https://job-boards.greenhouse.io/mercury/jobs/6217794004 | Mercury | Senior Analytics Engineer
 - [ ] https://job-boards.greenhouse.io/workleap/jobs/4555456007 | Workleap | Director of Data Engineering
 - [ ] https://job-boards.greenhouse.io/distantjob/jobs/8940352002 | DistantJob | Senior Data Platform Engineer (Analytics & AI)
+- [ ] https://job-boards.greenhouse.io/cobblestoneenergy4/jobs/7580733003 | Cobblestone Energy | Data Engineer (Dubai)
+- [ ] https://job-boards.greenhouse.io/propertyfinder/jobs/6923780003 | Property Finder | Senior Data Engineer (Dubai)
+- [ ] https://jobs.ashbyhq.com/immersivelabs/bfe3228b-cf95-4458-9aa6-f8c3246b6cb7 | Immersive Labs | Senior Analytics Engineer (UK Remote)
+- [ ] https://jobs.ashbyhq.com/midnite/dc3f757a-01fb-40a8-92bb-98cce64441cc | Midnite | Senior Data Engineer (Remote UK)
+- [ ] https://jobs.ashbyhq.com/camunda/a622b4e6-793b-442d-9196-3e984c4238bf | Camunda | Senior Data Engineer
+- [ ] https://jobs.ashbyhq.com/cybcube/ed57ef1a-aed8-420c-9a56-c3b724a356fe | CyberCube | Senior Data Platform Engineer
+- [ ] https://jobs.ashbyhq.com/Clera/15cde70f-2130-4a0b-94f4-ade89dcbcb91 | Clera | Senior Data Engineer (Remote)
+- [ ] https://apply.workable.com/raydar/j/76F2B54ABC/ | Raydar | Senior Data Engineer (UK Remote)
+- [ ] https://job-boards.greenhouse.io/fountain/jobs/4610668006 | Fountain | Senior Data Engineer (EU Remote)
+- [ ] https://job-boards.greenhouse.io/postscript/jobs/8373297002 | Postscript | Staff Data Engineer
+- [ ] https://job-boards.greenhouse.io/rollstack/jobs/4773051008 | Rollstack | Analytics Engineer (Remote)
+- [ ] https://jobs.lever.co/jobgether/0d5f2776-83f5-4a7c-a0e4-21e2d4df892a | Jobgether | Senior Data Engineer (AI-Native)
+- [ ] https://jobs.lever.co/jobgether/983f09d8-04fe-4cd9-b66d-94828e1cfbf9 | Jobgether | Senior Data Engineer (Team Lead)
+- [ ] https://jobs.lever.co/jobgether/991174f7-b8b4-4eaf-b020-b64da5fd5f50 | Jobgether | Senior Data Engineer
+- [ ] https://jobs.lever.co/jobgether/08e8cc73-48c1-4d99-97d8-9e9d79b6e1cf | Jobgether | Data & Analytics Engineer
+- [ ] https://jobs.lever.co/jobgether/7332aed1-42ae-4ecf-82c4-787da3124bf9 | Jobgether | Senior Data Engineer (Team Lead)
+- [ ] https://jobs.lever.co/jobgether/468605c6-7218-4c1b-b7a0-a6f69e5ef44d | Jobgether | Senior Data Platform Engineer
+- [ ] https://jobs.lever.co/jobgether/f82ecf93-2ae6-407d-b5ad-65ee477cda8b | Jobgether | Sr Staff Data Platform Engineer
+- [ ] https://jobs.lever.co/jobgether/0d43f98f-d57c-4411-896f-ec1206dffef4 | Jobgether | Senior Data Platform Engineer
+- [ ] https://jobs.lever.co/jobgether/8fc26bf2-2f89-4929-93d0-7cf9766cdcb5 | Jobgether | Head of Data Engineering
+- [ ] https://jobs.lever.co/jobgether/29dcfc25-078b-4c44-a20f-1306d786ac40 | Jobgether | Staff Data Engineer
