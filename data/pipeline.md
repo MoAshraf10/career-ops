@@ -1504,3 +1504,15 @@
 - [ ] https://jobs.lever.co/jobgether/0d43f98f-d57c-4411-896f-ec1206dffef4 | Jobgether | Senior Data Platform Engineer
 - [ ] https://jobs.lever.co/jobgether/8fc26bf2-2f89-4929-93d0-7cf9766cdcb5 | Jobgether | Head of Data Engineering
 - [ ] https://jobs.lever.co/jobgether/29dcfc25-078b-4c44-a20f-1306d786ac40 | Jobgether | Staff Data Engineer
+- [ ] https://job-boards.greenhouse.io/clearscoretechnologylimited/jobs/4523996101 | ClearScore | Analytics Engineer (London)
+- [ ] https://job-boards.greenhouse.io/clearscoretechnologylimited/jobs/4850010101 | ClearScore | Senior Analytics Engineer (London)
+- [ ] https://jobs.ashbyhq.com/masabi/2116054b-a9c9-482f-8ee2-84add76cefd0 | Masabi | Data Engineer AI & Analytics FTC (UK Remote)
+- [ ] https://jobs.ashbyhq.com/wayve/330f5ef2-63e5-4de1-aa2c-a7581a07ea1a | Wayve | Data Engineer Security Analytics (London)
+- [ ] https://jobs.ashbyhq.com/montu-uk/7ba45ebc-ac0d-4b0c-a1f6-7c9320a563ba | Montu UK | Senior Data Analyst Marketing Analytics (London)
+- [ ] https://job-boards.greenhouse.io/neweratech/jobs/8290329002 | New Era Technology | Celonis Data Engineer (Global)
+- [ ] https://job-boards.greenhouse.io/okx/jobs/6283654003 | OKX | Data Engineer (Dubai)
+- [ ] https://jobs.lever.co/360learning/1ea40e82-5e2c-4b83-8f20-bbcddf62640d | 360Learning | Analytics Engineer (Paris/Remote EU)
+- [ ] https://jobs.lever.co/jobgether/c7cfa1f8-834b-4429-92d0-8d57b657196f | Jobgether | Data Engineer Marketing Technology (Remote)
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/8132076 | Intercom | Staff Data Engineer GTM (Dublin/Remote)
+- [ ] https://apply.workable.com/huggingface/j/08E488BFBA | Hugging Face | Senior Data Engineer Bot Detection (EMEA Remote)
+- [ ] https://job-boards.greenhouse.io/oiga10pearls/jobs/4570762005 | 10Pearls/OIGA | Data Engineer Oil & Gas (Abu Dhabi)
