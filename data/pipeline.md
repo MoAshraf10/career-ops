@@ -1516,3 +1516,9 @@
 - [ ] https://job-boards.greenhouse.io/intercom/jobs/8132076 | Intercom | Staff Data Engineer GTM (Dublin/Remote)
 - [ ] https://apply.workable.com/huggingface/j/08E488BFBA | Hugging Face | Senior Data Engineer Bot Detection (EMEA Remote)
 - [ ] https://job-boards.greenhouse.io/oiga10pearls/jobs/4570762005 | 10Pearls/OIGA | Data Engineer Oil & Gas (Abu Dhabi)
+- [ ] https://jobs.lever.co/jobgether/fa798c85-42e2-429d-b4ce-e635dc71f80d | Jobgether | Staff Data Engineer, Corporate Engineering
+- [ ] https://jobs.lever.co/jobgether/954afc56-3d41-45ff-91d8-9b180db2f593 | Jobgether | Head of Data Engineering (UAE)
+- [ ] https://jobs.lever.co/jobgether/496f6ffc-bbf0-49b7-99fd-5aa14b9a24ef | Jobgether | AI Platform Engineer (UAE Remote)
+- [ ] https://jobs.lever.co/nimblerx/6150764d-3a63-4f07-8f7b-1fbab71fe7eb | NimbleRx | Senior Data Engineer (Toronto, Canada)
+- [ ] https://jobs.lever.co/pelmorex/8afee5fd-a4c2-4f2c-a8de-3ca7d58dabae | Pelmorex | Senior Data Engineer (Oakville/Montreal, Canada)
+- [ ] https://jobs.lever.co/tracktik/86aea528-0707-4e81-8cc8-8f53fa5b475a | TrackTik | Senior Data Engineer
