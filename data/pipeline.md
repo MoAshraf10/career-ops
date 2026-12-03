@@ -2,6 +2,10 @@
 
 ## Pendientes
 
+- [ ] https://jobs.lever.co/aleph/ee4b9f87-10fe-4044-8de4-da57a7c3241b | Aleph | Data Engineer (Belgrade, Serbia)
+- [ ] https://jobs.lever.co/aleph/7e8836fa-58e2-4b47-9a24-f85d56b6ae20 | Aleph | Data Engineer (Global Remote)
+- [ ] https://jobs.lever.co/aleph/79ecfdc1-a720-4684-ae0d-bafcfa36f171 | Aleph | Data Engineer (Global Remote)
+- [ ] https://jobs.lever.co/aleph/483eebc1-df8c-4e52-9abf-e1f0da473036 | Aleph | Data Engineer (Belgrade, Serbia)
 - [ ] https://jobs.ashbyhq.com/iterable/ab161445-bb97-4664-b5d3-6b660d536619 | Iterable | Data Engineer II
 - [ ] https://jobs.lever.co/snowplow/bce4f802-3d2e-403f-b7bd-79d4b474ed32 | Snowplow | Data Engineer
 - [ ] https://job-boards.greenhouse.io/precisionaq/jobs/5817615004 | Precision AQ | Data Product Manager
