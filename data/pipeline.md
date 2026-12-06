@@ -1538,3 +1538,6 @@
 - [ ] https://jobs.ashbyhq.com/polarsteps/264bba44-d088-419f-9674-d1f54a04caa1 | Polarsteps | Senior Data & Analytics Engineer (Amsterdam)
 - [ ] https://jobs.ashbyhq.com/kayak/2063db99-2a6c-415c-b8d1-8f6e358c6942 | KAYAK | Senior Data Engineer (Berlin)
 - [ ] https://job-boards.greenhouse.io/geotab/jobs/4959566008 | Geotab | Senior Product Manager - Data Platform (Canada)
+- [ ] https://job-boards.eu.greenhouse.io/jetbrains/jobs/4813883101 | JetBrains | Senior Data Engineer (EU - Berlin/Amsterdam/Munich)
+- [ ] https://job-boards.eu.greenhouse.io/jetbrains/jobs/4696226101 | JetBrains | Data Engineer - Data Office (EU - Berlin/Munich)
+- [ ] https://apply.workable.com/raydar/jobs/76F2B54ABC | Raydar | Senior Data Engineer (UK/Netherlands Remote)
