@@ -1541,3 +1541,8 @@
 - [ ] https://job-boards.eu.greenhouse.io/jetbrains/jobs/4813883101 | JetBrains | Senior Data Engineer (EU - Berlin/Amsterdam/Munich)
 - [ ] https://job-boards.eu.greenhouse.io/jetbrains/jobs/4696226101 | JetBrains | Data Engineer - Data Office (EU - Berlin/Munich)
 - [ ] https://apply.workable.com/raydar/jobs/76F2B54ABC | Raydar | Senior Data Engineer (UK/Netherlands Remote)
+- [ ] https://apply.workable.com/globalvision-careers/j/D331B2090D/ | GlobalVision | Senior Data Engineer (Remote)
+- [ ] https://jobs.ashbyhq.com/civicmarketplace/75dabef6-fd2d-432d-9b4c-e478d56a81b3 | CivicMarketplace | Data Engineer (London/Remote)
+- [ ] https://jobs.ashbyhq.com/eneba/e08071e7-7d1f-4c6b-ab71-dc3b90a35d5f | Eneba | Data Analytics Engineer (EU Remote)
+- [ ] https://apply.workable.com/raydar/jobs/C79C0C543F | Raydar | Sr/Staff Data Engineer (Canada/US Remote)
+- [ ] https://apply.workable.com/intersog-na/jobs/4DD36DBC5B | Intersog | Senior Data Engineer - Platform Experience (Canada)
