@@ -1546,3 +1546,6 @@
 - [ ] https://jobs.ashbyhq.com/eneba/e08071e7-7d1f-4c6b-ab71-dc3b90a35d5f | Eneba | Data Analytics Engineer (EU Remote)
 - [ ] https://apply.workable.com/raydar/jobs/C79C0C543F | Raydar | Sr/Staff Data Engineer (Canada/US Remote)
 - [ ] https://apply.workable.com/intersog-na/jobs/4DD36DBC5B | Intersog | Senior Data Engineer - Platform Experience (Canada)
+- [ ] https://jobs.ashbyhq.com/cohere/4ef5101e-b083-49cd-808a-54c754d159e5 | Cohere | Senior Staff Data Engineer (Toronto/Remote)
+- [ ] https://job-boards.greenhouse.io/braze/jobs/8412509 | Braze | Senior Analytics Engineer I
+- [ ] https://apply.workable.com/gsstech-group/j/D41F4491C8 | GSSTech Group | Senior Data Engineer - PySpark (Dubai, UAE)
