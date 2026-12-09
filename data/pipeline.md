@@ -1549,3 +1549,7 @@
 - [ ] https://jobs.ashbyhq.com/cohere/4ef5101e-b083-49cd-808a-54c754d159e5 | Cohere | Senior Staff Data Engineer (Toronto/Remote)
 - [ ] https://job-boards.greenhouse.io/braze/jobs/8412509 | Braze | Senior Analytics Engineer I
 - [ ] https://apply.workable.com/gsstech-group/j/D41F4491C8 | GSSTech Group | Senior Data Engineer - PySpark (Dubai, UAE)
+- [ ] https://job-boards.greenhouse.io/liberis/jobs/7642012 | Liberis | Data Product Manager (London, 6-month FTC)
+- [ ] https://jobs.lever.co/kitmanlabs/60eda91f-21de-43f2-8c48-0c1d9b0c3568 | Kitman Labs | Senior Data Engineer (Reporting & Analytics) (Dublin, Remote)
+- [ ] https://job-boards.greenhouse.io/launchdarkly/jobs/7692816003 | LaunchDarkly | Senior Data Analyst – Revenue & Metrics (Ireland, Remote)
+- [ ] https://job-boards.greenhouse.io/launchdarkly/jobs/7534107003 | LaunchDarkly | Data Analyst – Revenue & Metrics (Ireland, Remote)
