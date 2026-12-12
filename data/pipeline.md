@@ -1559,3 +1559,13 @@
 - [ ] https://job-boards.greenhouse.io/datapao/jobs/5073651101 | DATAPAO | Senior Data Engineer (Databricks, UK Remote)
 - [ ] https://job-boards.greenhouse.io/alpaca/jobs/6146909004 | Alpaca | Staff Analytics Engineer (Global Remote)
 - [ ] https://jobs.ashbyhq.com/vanta/795ab93b-57d9-4387-9cc1-ea7615721ec6 | Vanta | Senior Analytics Engineer (London/Dublin/Global)
+
+- [ ] https://job-boards.greenhouse.io/imagineworldwide/jobs/4464916009 | Imagine Worldwide | Senior Analytics Engineer
+- [ ] https://job-boards.greenhouse.io/hs/jobs/6702493 | Headspace | Senior Data Analyst
+- [ ] https://jobs.ashbyhq.com/tessera-labs/6d6663c0-84b8-4373-857d-9e48bc1fc363/application | Tessera Labs | Senior Data Platform Engineer
+- [ ] https://jobs.ashbyhq.com/knownwell/a7a7edd1-a60e-4708-a7c8-d0f821100fa1 | knownwell | Senior Data Analyst
+- [ ] https://jobs.ashbyhq.com/gridwise/09714da5-0df7-4f76-a0f6-30818a7bab69 | Gridwise | Senior Data Analyst
+- [ ] https://jobs.lever.co/jobgether/0c500a2a-9e41-43b9-a2c9-9c05b60c5afa | Jobgether | Data Engineer (Remote Netherlands)
+- [ ] https://jobs.lever.co/jobgether/8482bc06-6da0-4c7f-bb24-fd4c0c8de117 | Jobgether | Data Engineering Lead REMOTE UAE
+- [ ] https://jobs.lever.co/jobgether/2432459d-4586-4e50-9740-91d4615516e7 | Jobgether | Senior Data Engineer (Netherlands remote)
+- [ ] https://jobs.lever.co/arcadia/16fb294b-eb50-4f1d-a3e9-fd0c34a8594e | Arcadia | Lead Analytics Engineer
