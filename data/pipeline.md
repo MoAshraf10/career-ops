@@ -1569,3 +1569,16 @@
 - [ ] https://jobs.lever.co/jobgether/8482bc06-6da0-4c7f-bb24-fd4c0c8de117 | Jobgether | Data Engineering Lead REMOTE UAE
 - [ ] https://jobs.lever.co/jobgether/2432459d-4586-4e50-9740-91d4615516e7 | Jobgether | Senior Data Engineer (Netherlands remote)
 - [ ] https://jobs.lever.co/arcadia/16fb294b-eb50-4f1d-a3e9-fd0c34a8594e | Arcadia | Lead Analytics Engineer
+- [ ] https://job-boards.eu.greenhouse.io/ai71/jobs/4614189101 | ai71 | Data Engineer [UAE Nationals] (Abu Dhabi)
+- [ ] https://job-boards.greenhouse.io/hops/jobs/5309166007 | Hops | Senior Analytics Engineer (Europe Remote)
+- [ ] https://boards.eu.greenhouse.io/vaayutech/jobs/4041959101 | Vaayu | Senior Data Engineer / Analytics Engineer (Europe Remote)
+- [ ] https://job-boards.eu.greenhouse.io/mariadbplc/jobs/4960498101 | MariaDB | Senior Data Analytics Engineer (Europe Remote)
+- [ ] https://boards.greenhouse.io/cobblestoneenergy/jobs/4567802003 | Cobblestone Energy | DATA ENGINEER - Dubai or Remote
+- [ ] https://boards.greenhouse.io/dashlane/jobs/3926084 | Dashlane | Analytics Engineer - Data (Remote EU)
+- [ ] https://job-boards.greenhouse.io/artefact/jobs/7866724002 | Artefact | Data Engineer (Riyadh, Saudi Arabia)
+- [ ] https://job-boards.greenhouse.io/tailscale/jobs/4562134005 | Tailscale | Analytics Engineer, Data (Canada Remote)
+- [ ] https://jobs.lever.co/jobgether/22bc827b-7633-4e22-913d-91be7e583478 | Jobgether | Spontaneous Application - Data Engineer (Ireland Remote)
+- [ ] https://jobs.ashbyhq.com/tem/9d3b99f8-8b01-4bd9-99e0-a037aadc0b2e | Tem | Senior Data Engineer (UK)
+- [ ] https://jobs.lever.co/massive-rocket/ec5683ae-bc38-4304-ad1d-8f4d4ddfd2ed | Massive Rocket | Lead Data Engineer (Europe Remote)
+- [ ] https://job-boards.eu.greenhouse.io/remotepeople/jobs/4811247101 | Remote People | Senior Data Engineer (Europe/Asia Remote)
+- [ ] https://job-boards.greenhouse.io/versaterm/jobs/5125038008 | Versaterm | Senior Analytics Engineer (Canada Remote)
