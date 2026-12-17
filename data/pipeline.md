@@ -1582,3 +1582,8 @@
 - [ ] https://jobs.lever.co/massive-rocket/ec5683ae-bc38-4304-ad1d-8f4d4ddfd2ed | Massive Rocket | Lead Data Engineer (Europe Remote)
 - [ ] https://job-boards.eu.greenhouse.io/remotepeople/jobs/4811247101 | Remote People | Senior Data Engineer (Europe/Asia Remote)
 - [ ] https://job-boards.greenhouse.io/versaterm/jobs/5125038008 | Versaterm | Senior Analytics Engineer (Canada Remote)
+- [ ] https://job-boards.greenhouse.io/rithum/jobs/7257344 | Rithum | Senior Data Engineer (Ireland)
+- [ ] https://jobs.lever.co/jobgether/9ea24773-03cf-4cfc-9093-88cb914aeacd | Jobgether | Senior Analytics Engineer (Contract, Remote)
+- [ ] https://job-boards.greenhouse.io/cloudbeds/jobs/4739556005 | Cloudbeds | Tech Lead Data Engineer (Remote)
+- [ ] https://job-boards.greenhouse.io/datapao/jobs/5078033101 | DATAPAO | Senior AI Engineer - Databricks (UK Remote)
+- [ ] https://apply.workable.com/arondite/j/4191B80E96 | Arondite | Lead Data Engineer (London)
