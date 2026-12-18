@@ -1587,3 +1587,4 @@
 - [ ] https://job-boards.greenhouse.io/cloudbeds/jobs/4739556005 | Cloudbeds | Tech Lead Data Engineer (Remote)
 - [ ] https://job-boards.greenhouse.io/datapao/jobs/5078033101 | DATAPAO | Senior AI Engineer - Databricks (UK Remote)
 - [ ] https://apply.workable.com/arondite/j/4191B80E96 | Arondite | Lead Data Engineer (London)
+- [ ] https://apply.workable.com/arabicai/jobs/view/FD139F523F | Arabic.AI | Data Engineer (Riyadh, KSA) [liveness unverified]
