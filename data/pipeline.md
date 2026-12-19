@@ -1588,3 +1588,7 @@
 - [ ] https://job-boards.greenhouse.io/datapao/jobs/5078033101 | DATAPAO | Senior AI Engineer - Databricks (UK Remote)
 - [ ] https://apply.workable.com/arondite/j/4191B80E96 | Arondite | Lead Data Engineer (London)
 - [ ] https://apply.workable.com/arabicai/jobs/view/FD139F523F | Arabic.AI | Data Engineer (Riyadh, KSA) [liveness unverified]
+- [ ] https://jobs.mevp.com/companies/stake-2-8c90c700-0096-4021-a3b2-19d8742a6fa3/jobs/84182718-analytics-engineer | Stake | Analytics Engineer (Dubai) [liveness unverified]
+- [ ] https://jobs.hub71.com/companies/qashio/jobs/66258119-data-engineer | Qashio | Data Engineer (Dubai) [liveness unverified]
+- [ ] https://job-boards.greenhouse.io/doitintl/jobs/7544817003 | DoiT | Principal Data Engineer (Remote UK/IE/EU) [liveness unverified]
+- [ ] https://measurelab.recruitee.com/o/analytics-engineers | Measurelab | Analytics Engineer (UK Remote) [liveness unverified]
