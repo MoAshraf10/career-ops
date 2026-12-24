@@ -1589,3 +1589,6 @@
 - [ ] https://apply.workable.com/arondite/j/4191B80E96 | Arondite | Lead Data Engineer (London)
 - [ ] https://apply.workable.com/arabicai/jobs/view/FD139F523F | Arabic.AI | Data Engineer (Riyadh, KSA) [liveness unverified]
 - [ ] https://job-boards.greenhouse.io/doitintl/jobs/7544817003 | DoiT | Principal Data Engineer (Remote Ireland, EMEA) [liveness unverified]
+- [ ] https://apply.workable.com/raydar/jobs/view/C79C0C543F | Raydar | Sr/Staff Data Engineer (Canada Remote) [liveness unverified]
+- [ ] https://www.indexventures.com/startup-jobs/datasnipper/senior-data-engineer-1/ | DataSnipper | Senior Data Engineer, Data Platform (Amsterdam) [liveness unverified]
+- [ ] https://jobs.spacecapital.com/companies/roamler/jobs/85574406-senior-data-engineer-ai-ml-platform | Roamler | Senior Data Engineer, AI/ML Platform (Amsterdam, hybrid) [liveness unverified]
